@@ -70,3 +70,19 @@ img.pub_img {
   
 }
 
+
+.profile-links {
+    display: flex;
+    gap: 6px;
+}
+
+.profile-links a {
+    display: inline-flex;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+.profile-links a:hover,
+.profile-links a:focus {
+    background-color: #f0f2f4;
+}
